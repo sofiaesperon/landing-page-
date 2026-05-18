@@ -1,0 +1,40 @@
+:root{
+    --principal-padding: 4px;
+    --principal-margin: 50px;
+}
+body{
+font-family: system-ui, Arial, sans-serif;
+background-color: #f8f0ed;
+padding: var(--principal-padding);
+margin: var(--principal-margin);
+}
+h1{
+   color: #694d75; 
+   font-size: 35px;
+   text-align: center;
+}
+h2{
+    color: #815d91; 
+   font-size: 20px;
+}
+h4, summary{
+color: #a276b4; 
+   font-size: 16px;
+}
+strong{
+    color:#faa6d8
+}
+p{
+   font-size: 16px; 
+   color: #a07ec0
+}
+button{
+    background-color: #FAD4C0;
+    color: #694d75;
+    padding: 5px;
+}
+button:hover{
+    background-color: #FFB6E2;
+    color: #442b4e;
+    padding: 5px;
+}
